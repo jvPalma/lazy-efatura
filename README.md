@@ -15,17 +15,16 @@ Quando abres a pagina de **validacao de faturas** ou de **associacao de receitas
 
 Categoriza automaticamente NIFs ja conhecidos. NIFs desconhecidos ficam disponiveis para categorizacao manual. Deteta rejeicoes do portal e permite recategorizar.
 
-![Painel lateral - tab Faturas](assets/faturas-tab.jpg)
-
-Clicar no icone de categoria abre o seletor com todas as categorias do e-Fatura:
-
-![Seletor de categorias](assets/faturas-picker.jpg)
+| Descricao                                                                                                                                                          | UI                                                      |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------- |
+| Categoriza automaticamente NIFs ja conhecidos. NIFs desconhecidos ficam disponiveis para categorizacao manual. Deteta rejeicoes do portal e permite recategorizar. | ![Painel lateral - tab Faturas](assets/faturas-tab.jpg) |
+| Clicar no icone de categoria abre o seletor com todas as categorias do e-Fatura:                                                                                   | ![Seletor de categorias](assets/faturas-picker.jpg)     |
 
 ### Receitas
 
-Permite associar receitas (Sim/Nao) e definir cobertura (Total/Metade/Personalizado). Aplica automaticamente configuracoes a NIFs ja conhecidos.
-
-![Painel lateral - tab Receitas](assets/receitas-tab.jpg)
+| Descricao                                                                                                                                        | UI                                                        |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------- |
+| Permite associar receitas (Sim/Nao) e definir cobertura (Total/Metade/Personalizado). Aplica automaticamente configuracoes a NIFs ja conhecidos. | ![Painel lateral - tab Receitas](assets/receitas-tab.jpg) |
 
 ## Instalar
 
