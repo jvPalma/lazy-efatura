@@ -1,0 +1,1 @@
+export { useNifRegistry } from "./useNifRegistry";

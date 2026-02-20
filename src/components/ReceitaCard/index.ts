@@ -1,0 +1,1 @@
+export { ReceitaCard } from "./ReceitaCard";

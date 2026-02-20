@@ -1,0 +1,1 @@
+export { NifCard } from "./NifCard";

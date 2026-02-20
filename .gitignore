@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+
+*.local
+.env
+.env.*
+
+.DS_Store
+Thumbs.db
+
+*.tsbuildinfo
+
+CLAUDE.md
+.claude/

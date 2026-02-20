@@ -1,0 +1,3 @@
+export enum COLUMNS_MAPPING {
+  CATEGORY_BUTTONS_POSITION = 5,
+}

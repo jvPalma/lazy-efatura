@@ -1,0 +1,102 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #13151a;
+  color: #e5e7eb;
+}
+
+.header {
+  padding: 16px;
+  border-bottom: 1px solid #2a2d35;
+}
+
+.title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.content > [data-testid="nif-section"] + [data-testid="nif-section"] {
+  padding-top: 16px;
+  border-top: 1px solid #2a2d35;
+}
+
+.receitaList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #22c55e;
+  border-radius: 6px;
+  background: #22c55e20;
+  color: #22c55e;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    color 0.15s;
+}
+
+.submitBtn:hover {
+  background: #22c55e40;
+  color: #fff;
+}
+
+.receitaGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.receitaGroupLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 4px 0;
+}
+
+.receitaGroupCount {
+  font-size: 10px;
+  font-weight: 600;
+  color: #6b7280;
+  background: #2a2d35;
+  border-radius: 8px;
+  padding: 1px 6px;
+}
+
+.emptyState {
+  text-align: center;
+  color: #6b7280;
+  font-size: 13px;
+  padding: 24px 16px;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  color: #6b7280;
+  font-size: 14px;
+}

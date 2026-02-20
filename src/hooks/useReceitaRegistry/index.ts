@@ -1,0 +1,1 @@
+export { useReceitaRegistry } from "./useReceitaRegistry";

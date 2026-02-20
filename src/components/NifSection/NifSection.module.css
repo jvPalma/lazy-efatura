@@ -1,0 +1,51 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.count {
+  font-size: 11px;
+  font-weight: 600;
+  color: #6b7280;
+  background: #2a2d35;
+  padding: 0 6px;
+  border-radius: 10px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.showMore {
+  background: none;
+  border: 1px solid #3a3d45;
+  border-radius: 6px;
+  color: #9ca3af;
+  cursor: pointer;
+  font-size: 12px;
+  padding: 6px 12px;
+  text-align: center;
+  transition:
+    background 0.15s,
+    color 0.15s;
+}
+
+.showMore:hover {
+  background: #2a2d35;
+  color: #e5e7eb;
+}

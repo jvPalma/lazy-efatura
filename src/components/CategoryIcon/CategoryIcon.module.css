@@ -1,0 +1,25 @@
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  flex-shrink: 0;
+  padding: 4px;
+  transition: opacity 0.15s;
+}
+
+.icon:hover {
+  opacity: 0.8 !important;
+}
+
+.icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.placeholder {
+  font-size: 14px;
+  font-weight: 700;
+}

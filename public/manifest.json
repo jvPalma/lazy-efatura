@@ -1,0 +1,37 @@
+{
+  "name": "Lazy efatura",
+  "description": "Ferramenta de ajuda na pré-seleção de categorias nas faturas do Portal EFatura",
+  "version": "2.0.0",
+  "manifest_version": 3,
+  "action": {
+    "default_title": "Abrir Lazy efatura"
+  },
+  "icons": {
+    "16": "logo192.png",
+    "48": "logo192.png",
+    "128": "logo192.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{5884c18a-64bc-4d09-a7f0-1fa61a447d88}"
+    }
+  },
+  "permissions": ["storage", "sidePanel", "activeTab"],
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "background": {
+    "service_worker": "static/js/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://faturas.portaldasfinancas.gov.pt/resolverListaPendenciasAdquirenteForm.action",
+        "https://faturas.portaldasfinancas.gov.pt/resolverListaPendenciasAdquirente.action",
+        "https://faturas.portaldasfinancas.gov.pt/associarListaPossiveisReceitasForm.action",
+        "https://faturas.portaldasfinancas.gov.pt/associarListaPossiveisReceitas.action"
+      ],
+      "js": ["./static/js/content.js"]
+    }
+  ]
+}

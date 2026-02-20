@@ -1,0 +1,31 @@
+.tabBar {
+  display: flex;
+  gap: 4px;
+  background: #1e2128;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.tab {
+  flex: 1;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: #6b7280;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    color 0.15s;
+}
+
+.tab:hover {
+  color: #9ca3af;
+}
+
+.active {
+  background: #2a2d35;
+  color: #fff;
+}
