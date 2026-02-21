@@ -1,6 +1,6 @@
 {
   "name": "lazy-efatura",
-  "version": "1.2.0",
+  "version": "1.0.0",
   "description": "Ferramenta de ajuda na pré-seleção de categorias nas faturas do Portal EFatura",
   "license": "MIT",
   "type": "module",
@@ -11,6 +11,8 @@
   "scripts": {
     "start": "vite",
     "build": "vite build && vite build --config vite.config.content.ts && vite build --config vite.config.background.ts",
+    "build:chrome": "yarn build && cd build && zip -r ../lazy-efatura.zip . && cd .. && echo 'Created lazy-efatura.zip'",
+    "icons": "node scripts/generate-icons.mjs",
     "preview": "vite preview",
     "test": "vitest",
     "format": "prettier --write .",
@@ -30,6 +32,7 @@
     "jsdom": "28.1.0",
     "oxlint": "1.49.0",
     "prettier": "3.8.1",
+    "sharp": "^0.34.5",
     "typescript": "5.9.3",
     "vite": "7.3.1",
     "vitest": "4.0.18"

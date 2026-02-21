@@ -69,11 +69,13 @@
 }
 
 .actionBtn {
+  position: relative;
   flex: 1 1 25%;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 12px 0;
+  min-height: 48px;
   background: #1e2128;
   border: none;
   border-radius: 8px;
@@ -87,4 +89,21 @@
 .actionBtn:hover {
   background: #2a2d35;
   color: #e5e7eb;
+}
+
+.actionBtn:hover::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 10px;
+  background: #111318;
+  color: #e5e7eb;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  border-radius: 6px;
+  pointer-events: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
 }

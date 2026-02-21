@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a6bb5"/>
+      <stop offset="100%" stop-color="#0d4a80"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e8edf2"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square background -->
+  <rect width="128" height="128" rx="24" ry="24" fill="url(#bg)"/>
+  <!-- Receipt body -->
+  <path d="M36 22 L92 22 L92 100 L86 94 L80 100 L74 94 L68 100 L62 94 L56 100 L50 94 L44 100 L36 100 Z" fill="url(#paper)" opacity="0.95"/>
+  <!-- Receipt lines -->
+  <rect x="46" y="38" width="36" height="4" rx="2" fill="#1a6bb5" opacity="0.3"/>
+  <rect x="46" y="50" width="28" height="4" rx="2" fill="#1a6bb5" opacity="0.3"/>
+  <rect x="46" y="62" width="32" height="4" rx="2" fill="#1a6bb5" opacity="0.3"/>
+  <!-- Checkmark circle -->
+  <circle cx="88" cy="88" r="22" fill="#22a667"/>
+  <circle cx="88" cy="88" r="19" fill="#2bbd74"/>
+  <!-- Checkmark -->
+  <polyline points="78,88 85,95 99,81" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -33,7 +33,7 @@ export const ToggleSection = ({
         className={styles["actionBtn"]}
         onClick={onExport}
         aria-label="Exportar dados"
-        title="Exportar"
+        data-tooltip="Exportar"
       >
         <svg
           width="18"
@@ -55,7 +55,7 @@ export const ToggleSection = ({
         className={styles["actionBtn"]}
         onClick={onImport}
         aria-label="Importar dados"
-        title="Importar"
+        data-tooltip="Importar"
       >
         <svg
           width="18"

@@ -1,20 +1,20 @@
 {
-  "name": "Lazy efatura",
-  "description": "Ferramenta de ajuda na pré-seleção de categorias nas faturas do Portal EFatura",
-  "version": "2.0.0",
+  "name": "Lazy eFatura",
+  "description": "Ferramenta de ajuda na pré-seleção de categorias nas faturas do Portal eFatura",
+  "version": "1.0.0",
   "manifest_version": 3,
   "action": {
-    "default_title": "Abrir Lazy efatura"
+    "default_title": "Abrir Lazy eFatura",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
   },
   "icons": {
-    "16": "logo192.png",
-    "48": "logo192.png",
-    "128": "logo192.png"
-  },
-  "browser_specific_settings": {
-    "gecko": {
-      "id": "{5884c18a-64bc-4d09-a7f0-1fa61a447d88}"
-    }
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
   },
   "permissions": ["storage", "sidePanel", "activeTab"],
   "side_panel": {

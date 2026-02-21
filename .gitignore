@@ -10,6 +10,7 @@ dist/
 Thumbs.db
 
 *.tsbuildinfo
+*.zip
 
 CLAUDE.md
 .claude/
