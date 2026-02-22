@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#0d4a80"/>
+      <stop offset="50%" stop-color="#112d4e"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a6bb5"/>
+      <stop offset="100%" stop-color="#0d4a80"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e8edf2"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22a667"/>
+      <stop offset="100%" stop-color="#2bbd74"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="8" stdDeviation="20" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+
+    <!-- Reusable icon symbols for background -->
+    <symbol id="icon-saude" viewBox="0 0 512 512">
+      <path d="M192,154.368 L256,282.369 L290.517,213.333 L420.736,213.333 C390.678,271.16 335.766,335.16 256,405.333 C176.234,335.16 121.322,271.16 91.264,213.333 L162.518,213.333 L192,154.368 Z M332.8,0 C396.423,0 448,51.577 448,115.2 C448,132.924 444.922,151.413 438.765,170.666 L311.851,170.667 L288,122.964 L256,186.944 L192,58.964 L136.128,170.667 L73.235,170.666 C67.078,151.413 64,132.924 64,115.2 C64,51.577 115.577,0 179.2,0 C208.713,0 235.634,11.098 256.017,29.348 C276.383,11.091 303.296,0 332.8,0 Z"/>
+    </symbol>
+    <symbol id="icon-reparacao-automovel" viewBox="0 0 24 24">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M2 14.803v6.447c0 .414.336.75.75.75h1.614a.75.75 0 0 0 .74-.627L5.5 19h13l.395 2.373a.75.75 0 0 0 .74.627h1.615a.75.75 0 0 0 .75-.75v-6.447a5.954 5.954 0 0 0-1-3.303l-.78-1.17a1.994 1.994 0 0 1-.178-.33h.994a.75.75 0 0 0 .671-.415l.25-.5A.75.75 0 0 0 21.287 8H19.6l-.31-1.546a2.5 2.5 0 0 0-1.885-1.944C15.943 4.17 14.141 4 12 4c-2.142 0-3.943.17-5.405.51a2.5 2.5 0 0 0-1.886 1.944L4.399 8H2.714a.75.75 0 0 0-.67 1.085l.25.5a.75.75 0 0 0 .67.415h.995a1.999 1.999 0 0 1-.178.33L3 11.5c-.652.978-1 2.127-1 3.303zm15.961-4.799a4 4 0 0 0 .34.997H5.699c.157-.315.271-.65.34-.997l.632-3.157a.5.5 0 0 1 .377-.39C8.346 6.157 10 6 12 6c2 0 3.654.156 4.952.458a.5.5 0 0 1 .378.389l.631 3.157zM5.5 16a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM20 14.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/>
+    </symbol>
+    <symbol id="icon-animais" viewBox="0 0 15 15">
+      <path d="M4.852 1.885L4.117.334 3.214.762l.735 1.551zM2.398 3.002L1.663 1.452.759 1.88l.735 1.551zM7.299 3.083L6.593 1.46l-.917.399.706 1.623zM3.751 3.773c.55-.226 1.196-.233 1.771.078l1.661.826c.786.418 1.123 1.484.453 2.235-.301.374-.764.53-1.179.53h-.736c-.193 0-.337.075-.404.161l-.005.007-.427.526c-.301.382-.769.541-1.189.541-1.917 0-2.661-1.867-2.471-2.779l.368-1.765c.003-.013.006-.027.01-.04.156-.523.55-1.074 1.148-1.32z"/>
+    </symbol>
+    <symbol id="icon-imoveis" viewBox="0 0 24 24">
+      <path fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M2 22H22"/>
+      <path fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M2.95 22L3 9.97c0-.61.29-1.19.77-1.57L10.77 2.95c.72-.56 1.73-.56 2.46 0L20.23 8.39c.49.38.77.96.77 1.58V22"/>
+      <path fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M13 17H11c-.83 0-1.5.67-1.5 1.5V22h5v-3.5c0-.83-.67-1.5-1.5-1.5z"/>
+      <path fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M9.5 13.75H7.5c-.55 0-1-.45-1-1v-1.5c0-.55.45-1 1-1h2c.55 0 1 .45 1 1v1.5c0 .55-.45 1-1 1z"/>
+      <path fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M16.5 13.75H14.5c-.55 0-1-.45-1-1v-1.5c0-.55.45-1 1-1h2c.55 0 1 .45 1 1v1.5c0 .55-.45 1-1 1z"/>
+      <path fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" d="M19 7L18.97 4H14.57"/>
+    </symbol>
+    <symbol id="icon-alimentacao" viewBox="0 0 122.88 115.21">
+      <path d="M29.03,100.46l20.79-25.21l9.51,12.13L41,110.69C33.98,119.61,20.99,110.21,29.03,100.46zM53.31,43.05c1.98-6.46,1.07-11.98-6.37-20.18L28.76,1c-2.58-3.03-8.66,1.42-6.12,5.09L37.18,24c2.75,3.34-2.36,7.76-5.2,4.32L16.94,9.8c-2.8-3.21-8.59,1.03-5.66,4.7c4.24,5.1,10.8,13.43,15.04,18.53c2.94,2.99-1.53,7.42-4.43,3.69L6.96,18.32c-2.19-2.38-5.77-0.9-6.72,1.88c-1.02,2.97,1.49,5.14,3.2,7.34L20.1,49.06c5.17,5.99,10.95,9.54,17.67,7.53c1.03-0.31,2.29-0.94,3.64-1.77l44.76,57.78c2.41,3.11,7.06,3.44,10.08,0.93l0.69-0.57c3.4-2.83,3.95-8,1.04-11.34L50.58,47.16C51.96,45.62,52.97,44.16,53.31,43.05zM65.98,55.65l7.37-8.94C63.87,23.21,99-8.11,116.03,6.29C136.72,23.8,105.97,66,84.36,55.57l-8.73,11.09L65.98,55.65z"/>
+    </symbol>
+    <symbol id="icon-transportes" viewBox="0 0 512 512">
+      <path d="M437.575,351.629V89.868C437.575,40.233,397.351,0,347.707,0H164.293c-49.625,0-89.868,40.233-89.868,89.868v261.761c0,37.628,27.383,68.98,63.269,75.221L81.334,512h50.11l23.132-34.961h202.867L380.574,512h50.101l-56.35-85.15C410.201,420.601,437.575,389.257,437.575,351.629z M178.182,40.348h155.636v25.94H178.182V40.348z M131.355,124.186c0-11.284,9.137-20.438,20.421-20.438h208.456c11.276,0,20.429,9.154,20.429,20.438v86.206c0,11.284-9.154,20.429-20.429,20.429H151.777c-11.284,0-20.421-9.145-20.421-20.429V124.186z M150.808,374.004c-13.158,0-23.826-10.668-23.826-23.818c0-13.167,10.668-23.836,23.826-23.836c13.159,0,23.827,10.668,23.827,23.836C174.635,363.336,163.967,374.004,150.808,374.004z M169.618,454.312l17.41-26.318h137.953l17.41,26.318H169.618z M361.201,374.004c-13.158,0-23.826-10.668-23.826-23.818c0-13.167,10.668-23.836,23.826-23.836c13.159,0,23.827,10.668,23.827,23.836C385.028,363.336,374.36,374.004,361.201,374.004z"/>
+    </symbol>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+
+  <!-- Scattered category icons as subtle background -->
+  <g transform="translate(70, 120) rotate(-15)">
+    <use href="#icon-saude" width="140" height="140" fill="#6e9ecb" opacity="0.3"/>
+  </g>
+  <g transform="translate(350, 220) rotate(20)">
+    <use href="#icon-reparacao-automovel" width="110" height="110" fill="#6e9ecb" opacity="0.3"/>
+  </g>
+  <g transform="translate(-15, 700) rotate(00)">
+    <use href="#icon-animais" width="120" height="120" fill="#6e9ecb" opacity="0.3"/>
+  </g>
+  <g transform="translate(80, 1440) rotate(20)">
+    <use href="#icon-transportes" width="100" height="100" fill="#579ad9" opacity="0.3"/>
+  </g>
+  <g transform="translate(260, 1300) rotate(15)">
+    <use href="#icon-alimentacao" width="110" height="110" fill="#579ad9" opacity="0.3"/>
+  </g>
+  <g transform="translate(300, 1580) rotate(-10)">
+    <use href="#icon-imoveis" width="120" height="120" fill="none" stroke="#579ad9" stroke-width="1.2" opacity="0.3"/>
+  </g>
+
+  <!-- Top accent line -->
+  <rect x="80" y="280" width="80" height="4" rx="2" fill="#2bbd74" opacity="0.8"/>
+
+  <!-- Logo icon -->
+  <g transform="translate(80, 440) scale(1.6)" filter="url(#shadow)">
+    <rect width="128" height="128" rx="24" ry="24" fill="url(#accent)"/>
+    <path d="M36 22 L92 22 L92 100 L86 94 L80 100 L74 94 L68 100 L62 94 L56 100 L50 94 L44 100 L36 100 Z" fill="url(#paper)" opacity="0.95"/>
+    <rect x="46" y="38" width="36" height="4" rx="2" fill="#1a6bb5" opacity="0.3"/>
+    <rect x="46" y="50" width="28" height="4" rx="2" fill="#1a6bb5" opacity="0.3"/>
+    <rect x="46" y="62" width="32" height="4" rx="2" fill="#1a6bb5" opacity="0.3"/>
+    <circle cx="88" cy="88" r="22" fill="#22a667"/>
+    <circle cx="88" cy="88" r="19" fill="#2bbd74"/>
+    <polyline points="78,88 85,95 99,81" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- App name — two lines to fit left column -->
+  <text x="80" y="730" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#ffffff" letter-spacing="0.5">Lazy</text>
+  <text x="80" y="810" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#2bbd74" letter-spacing="0.5">eFatura</text>
+
+  <!-- Divider -->
+  <rect x="80" y="845" width="120" height="3" rx="1.5" fill="url(#greenGrad)" opacity="0.9"/>
+
+  <!-- Tagline -->
+  <text x="80" y="910" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" fill="#8aa8c7">Categoriza as tuas</text>
+  <text x="80" y="952" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" fill="#8aa8c7">faturas automaticamente</text>
+  <text x="80" y="994" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" fill="#8aa8c7">no portal e-Fatura</text>
+
+  <!-- Pills stacked -->
+  <g transform="translate(80, 1080)">
+    <rect x="0" y="0" width="300" height="56" rx="28" fill="#2bbd74" opacity="0.15" stroke="#2bbd74" stroke-width="1" stroke-opacity="0.3"/>
+    <text x="150" y="36" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#2bbd74">Chrome Extension</text>
+    <rect x="0" y="72" width="300" height="56" rx="28" fill="#1a6bb5" opacity="0.15" stroke="#1a6bb5" stroke-width="1" stroke-opacity="0.3"/>
+    <text x="150" y="108" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#6db3e8">Gratuita</text>
+  </g>
+
+  <!-- Subtle edge glow where screenshot meets background -->
+  <rect x="460" y="240" width="4" height="1440" rx="2" fill="#1a6bb5" opacity="0.06"/>
+
+  <!-- Bottom link space -->
+  <rect x="340" y="1740" width="400" height="60" rx="30" fill="#ffffff" opacity="0.3"/>
+  <text x="540" y="1778" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#6db3e8" opacity="0.7">Link na bio</text>
+</svg>
